@@ -1,0 +1,16 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.git/
+.github/
+.env
+.pytest_cache/
+uploads/
+faiss_indexes/
+faiss_index/
+tests/
+*.md
+.gitignore
+.dockerignore
